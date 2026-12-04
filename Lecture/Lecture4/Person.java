@@ -11,12 +11,12 @@ public class Person {
   }
 
   // Attributes
-  private String first_name;
-  private String last_name;
+  protected String first_name;
+  protected String last_name;
 
-  private int change_day;
-  private int change_month;
-  private int change_year;
+  protected int change_day;
+  protected int change_month;
+  protected int change_year;
 
   // Constructor
   public Person() {
