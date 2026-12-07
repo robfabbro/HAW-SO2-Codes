@@ -1,0 +1,155 @@
+#### START  - Greeting Message
+- *Welcome to the Student Management System!*
+
+#### User Receives a List of Choices Actions
+- *What would you like to do today?*
+  - (1) Person Management
+  - (0) Exit Program
+   
+##### (1) Person Management
+- (1) Modify Persons
+  - (1) Add Multiple Persons (Via File)?
+  - (2) Add Single Person (via Terminal)?
+    - *What Type Of Person Would You Like To Add?*
+    - (1) Student
+    - (2) Professor
+    - (3) Staff
+      - *Enter First Name:* 
+      - *Enter Last Name:* 
+      - *Enter Age:*
+      - [Person is Created With ID: {ID} & Log Appears]
+      - *Continue with {Person Type} Specific Fields? (Y/N)*
+        - Y: Continue
+          - Student
+            - *Enter Grade:*
+          - Professor
+            - *Enter Department:*
+          - Staff
+            - *Enter Position*
+            - [Person is Modified With ID: {ID} & Log Appears]
+            - [Return to the Main Menu]
+        - N: [Return to the Main Menu]
+  - (3) Edit/Remove Person
+    - *Which action would you like to take?*
+      - (1) Edit
+      - (2) Remove
+        - *How would you like to search for persons to edit?*
+          - (1) By ID / Matriculation Number
+            - *Enter Mininum ID/Matriculation Number: (Valid/Invalid)*
+              - Invalid: 
+                - [Throw Exception and Log Error]
+                - [Prompt to Try Again]
+              - Valid:
+                - *Enter Maximum ID/Matriculation Number: (Valid/Invalid)*
+                  - Invalid: 
+                    - [Throw Exception and Log Error]
+                    - [Prompt to Try Again]
+                  - Valid (Found/Not Found):
+                    - Not Found:
+                      - [Throw No Person Found Exception and Log Error]
+                      - [Return To Main Menu]
+                    - Found:
+                      - [Display List of Persons Numbered]
+                      - *Select Person you would like to Edit (Valid/Invalid)*
+                        - Invalid: 
+                          - [Throw Exception and Log Error]
+                          - [Prompt to Try Again]
+                        - Valid:
+                          - *Enter New First Name (Currently: {First Name}):
+                          - *Enter New Last Name (Currently: {Last Name}):
+                          - *Enter New Age (Currently: {Age}):
+                          - [Person is Modified With ID: {ID} & Log Appears]
+                        -  *Continue with {Person Type} Specific Fields? (Y/N)*
+                           - Y: Continue
+                             - Student
+                               - *Enter Grade:*
+                             - Professor
+                               - *Enter Department:*
+                             - Staff
+                               - *Enter Position*
+                             - [Person is Modified With ID: {ID} & Log Appears]
+                             - [Return to the Main Menu]      
+                           - N: [Return to the Main Menu]
+          - (2) By Name
+            - *Enter Name (Partial Search) (Found/Not Found):
+              - Not Found:
+                - [Throw No Person Found Exception and Log Error]
+                - [Return To Main Menu]
+              - Found:
+                - [Display List of Persons Numbered]
+                - *Select Person you would like to Edit (Valid/Invalid)*
+                  - Invalid: 
+                    - [Throw Exception and Log Error]
+                    - [Prompt to Try Again]
+                  - Valid:
+                    - *Enter New First Name (Currently: {First Name}):
+                    - *Enter New Last Name (Currently: {Last Name}):
+                    - *Enter New Age (Currently: {Age}):
+                    - [Person is Modified With ID: {ID} & Log Appears]
+                  -  *Continue with {Person Type} Specific Fields? (Y/N)*
+                     - Y: Continue
+                       - Student
+                         - *Enter Grade:*
+                       - Professor
+                         - *Enter Department:*
+                       - Staff
+                         - *Enter Position*
+                       - [Person is Modified With ID: {ID} & Log Appears]
+                       - [Return to the Main Menu]      
+                     - N: [Return to the Main Menu]
+          - (3) By Age
+            -  *Enter Mininum Age: (Valid/Invalid)*
+                - Invalid: 
+                  - [Throw Exception and Log Error]
+                  - [Prompt to Try Again]
+                - Valid:
+                  - *Enter Maximum Age: (Valid/Invalid)*
+                    - Invalid: 
+                      - [Throw Exception and Log Error]
+                      - [Prompt to Try Again]
+                    - Valid (Found/Not Found):
+                      - Not Found:
+                        - [Throw No Person Found Exception and Log Error]
+                        - [Return To Main Menu]
+                      - Found:
+                        - [Display List of Persons Numbered]
+                        - *Select Person you would like to Edit (Valid/Invalid)*
+                          - Invalid: 
+                            - [Throw Exception and Log Error]
+                            - [Prompt to Try Again]
+                          - Valid:
+                            - *Enter New First Name (Currently: {First Name}):
+                            - *Enter New Last Name (Currently: {Last Name}):
+                            - *Enter New Age (Currently: {Age}):
+                            - [Person is Modified With ID: {ID} & Log Appears]
+                          -  *Continue with {Person Type} Specific Fields? (Y/N)*
+                             - Y: Continue
+                               - Student
+                                 - *Enter Grade:*
+                               - Professor
+                                 - *Enter Department:*
+                               - Staff
+                                 - *Enter Position*
+                               - [Person is Modified With ID: {ID} & Log Appears]
+                               - [Return to the Main Menu]      
+                             - N: [Return to the Main Menu]
+  - (0) Return to Person Management Options
+
+- (2) Display All Persons In System
+  - [Prints Nice Formatted Terminal Table of All People in System] 
+- (3) Export The List of Persons (Either By CSV or JSON)
+  - *Which File Would You Like To Export*
+    - (1) CSV
+      - [Write data to persons.CSV]
+      - [Log File Created]
+    - (2) JSON
+      - [Write data to persons.JSON]
+      - [Log File Created]
+- (0) Return to Main Menu
+
+
+
+#### (0) Exit
+
+# TODO
+#### (2) Course Management

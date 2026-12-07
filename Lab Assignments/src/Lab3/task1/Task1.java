@@ -4,7 +4,6 @@ public class Task1 {
   public static void main(String[] args) throws Exception {
 
     // Greeting Message
-    System.out.println("\nMoin Moin!");
     System.out.println("\nWelcome to the Student Management System!");
 
     // Creates Student Manager Object
