@@ -44,7 +44,7 @@ public class MenuPersonManagement
           break;
 
         case 4:
-          displayAllPersons();
+          personRegistry.displayAllPersons();
           break;
 
         case 5:
@@ -53,9 +53,5 @@ public class MenuPersonManagement
       }
 
     } while (choice != 0);
-  }
-
-  private void displayAllPersons() {
-
   }
 }

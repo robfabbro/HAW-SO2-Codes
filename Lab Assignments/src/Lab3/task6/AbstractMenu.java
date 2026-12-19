@@ -12,18 +12,14 @@ public abstract class AbstractMenu implements InterfaceMenu {
     this.personRegistry = personRegistry;
   }
 
-  protected int promptInt(
-      String prompt,
-      int min,
-      int max) {
+  protected int promptInt(String prompt,int min,int max) {
 
     while (true) {
 
       System.out.print(prompt);
 
       if (!scanner.hasNextInt()) {
-        System.out.println(
-            "Invalid input.");
+        System.out.println("Input is invalid.");
         scanner.nextLine();
         continue;
       }

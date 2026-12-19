@@ -29,18 +29,6 @@ public class Professor extends Person {
     this.department = department;
   } 
 
-  // Constructor with all parameters
-  public Professor(String firstName,
-      String lastName,
-      int changeDay,
-      int changeMonth,
-      int changeYear,
-      int age,
-      String department) {
-    super(firstName, lastName, changeDay, changeMonth, changeYear, age);
-    this.department = department;
-  }
-
   // Getters and Setters
   public String getDepartment() {
     return department;

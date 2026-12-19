@@ -1,9 +1,9 @@
 package task6;
 
 import java.util.Scanner;
+import java.util.List;
 
-public class MenuImportPersons
-    extends AbstractMenu {
+public class MenuImportPersons extends AbstractMenu {
 
   public MenuImportPersons(Scanner scanner, PersonRegistry personRegistry) {
     super(scanner, personRegistry);
@@ -12,36 +12,23 @@ public class MenuImportPersons
   @Override
   public void start() {
 
-    int choice;
+    System.out.println("\nFILE IMPORT");
+    System.out.println("----------------------------------");
+    System.out.println("Enter your file name: ");
+    String fileName = scanner.nextLine();
 
-    do {
+    PersonDataManager dataManager = new PersonDataManager();
+    List<Person> personsToAdd;
+    try {
+      personsToAdd = dataManager.loadFromFile(fileName);
+    } catch (ExceptionDataPersistence e) {
+      System.out.print(e.getMessage());
+      personsToAdd = null;
+    }
 
-      System.out.println("\nEXPORT DATA TO FILE MANAGEMENT");
-      System.out.println("----------------------------------");
-      System.out.println("What would you like to do next?");
-      System.out.println("----------------------------------");
-      System.out.println("1. Export Data to CSV");
-      System.out.println("2. Export Data to JSON");
-      System.out.println("0. Return to Previous Menu");
-
-      choice = promptInt("Choice: ", 0, 2);
-
-      switch (choice) {
-        case 1:
-          exportToCSV();
-          break;
-
-        case 2:
-          exportToJSON();
-          break;
-      }
-
-    } while (choice != 0);
   }
 
-  public void exportToCSV() {
-  }
+  private void displayAllPersons() {
 
-  public void exportToJSON() {
   }
 }

@@ -13,13 +13,29 @@ public class PersonRegistry {
     observers = new ArrayList<InterfaceObserver>();
   }
 
-  //getters and setters
-  public ArrayList<Person> getStudents() {
+  // getters and setters
+  public ArrayList<Person> getPersons() {
     return persons;
   }
 
+  public void displayAllPersons() {
+
+      System.out.println("\nDISPLAYING ALL PERSON DATA");
+      System.out.println("----------------------------------\n");
+
+    int personCount = 0;
+    for(Person person : persons){
+      personCount++;
+      System.out.println("---------- Person "+ personCount +" ----------");
+      person.displayInfo();
+    }
+    if(personCount == 0){
+      System.out.println("PersonRegistry is currently empty...\n\n");
+    }
+  }
+
   // ************************
-  //SORTING METHODS
+  // SORTING METHODS
   // ************************
   // sort the persons by name in ascending order
   public void sortByName() {
@@ -32,7 +48,7 @@ public class PersonRegistry {
   }
 
   // ************************
-  //SEARCH METHODS
+  // SEARCH METHODS
   // ************************
   // find persons by partial name match (case-insensitive)
   public ArrayList<Person> findPersonsByName(String name) {
@@ -90,7 +106,7 @@ public class PersonRegistry {
   }
 
   // ************************
-  //OBSERVER MANAGEMENT METHODS
+  // OBSERVER MANAGEMENT METHODS
   // ************************
   public void addObserver(InterfaceObserver observer) {
     observers.add(observer);
@@ -99,7 +115,6 @@ public class PersonRegistry {
   public void removeObserver(InterfaceObserver observer) {
     observers.remove(observer);
   }
-
 
   // ************************
   // OBSERVER NOTIFICATION METHODS
@@ -142,6 +157,5 @@ public class PersonRegistry {
     person.setAge(newAge);
     notifyPersonModified(person);
   }
-
 
 }
